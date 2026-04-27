@@ -1,0 +1,12 @@
+[2024-01-01 14:00:01] ERROR: Database connection failed
+[2024-01-01 14:05:23] ERROR: Timeout exceeded
+[2024-01-01 14:10:45] ERROR: Database connection failed
+[2024-01-01 14:15:00] INFO: Service started successfully
+[2024-01-01 14:20:11] ERROR: Database connection failed
+[2024-01-01 14:25:33] ERROR: Timeout exceeded
+[2024-01-01 14:30:55] ERROR: Null pointer exception
+[2024-01-01 14:35:00] ERROR: Database connection failed
+[2024-01-01 15:00:01] INFO: Health check passed
+[2024-01-01 15:10:22] ERROR: Timeout exceeded
+[2024-01-01 15:30:00] ERROR: Database connection failed
+[2024-01-01 16:05:00] INFO: Deployment complete
